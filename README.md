@@ -1,16 +1,30 @@
-## Hi there 👋
+# Hi, I'm Nithya J 👋
 
-<!--
-**nithyaj-dev/nithyaj-dev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Python Developer | AI & Machine Learning Enthusiast
 
-Here are some ideas to get you started:
+I'm a Computer Science graduate with experience in software development and AI & Data Science projects.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I enjoy building practical applications and solving real-world problems using Python and Machine Learning.
+
+### 💻 Technical Skills
+
+- **Programming:** Python, SQL
+- **AI & Machine Learning:** Machine Learning, Data Analysis
+- **Frameworks:** Flask, Django, FastAPI
+- **Libraries:** NumPy, Pandas
+- **Databases:** MySQL, PostgreSQL
+
+### 🚀 Featured Projects
+
+Coming Soon...
+
+### 🎯 Currently Working On
+
+- Building AI & Machine Learning projects
+- Improving Python development skills
+- Learning and exploring new technologies
+
+### 📫 Connect With Me
+
+- GitHub: https://github.com/nithyaj-dev
+
